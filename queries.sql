@@ -1,7 +1,8 @@
 use skillnest;
 
-select titre, formateur, prix from categories;
+-- ========================= Day 4
 
+select titre, formateur, prix from categories;
 
 update courses set etat = "publié", date_publication = CURDATE() where id = 27;
 
@@ -14,5 +15,24 @@ select * from courses where note is not null order by date_publication desc, not
 select distinct formateur from courses;
 
 select * from courses where note is null;
+
+
+-- =============================== Day 5
+
+-- ----> 1
+select count(etat="publié") as nb_courses_publie, avg(prix) 
+    as prix_avr from courses where prix > 0;
+
+select max(prix) as plus_haut, min(prix) as plus_bas from courses;
+
+select sum(nb_inscrits) as total_inscrits, 
+    sum(nb_inscrits)*sum(prix) as chiffre_d_affaires from courses;
+
+-- ------> 2
+
+
+
+
+
 
 
