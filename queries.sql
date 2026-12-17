@@ -30,7 +30,13 @@ select sum(nb_inscrits) as total_inscrits,
 
 -- ------> 2
 
+select niveau, count(*) as num_cours from courses group by niveau;
 
+select formateur, sum(nb_inscrits) as num_inscrits 
+from courses group by formateur order by sum(nb_inscrits) desc;
+
+select formateur, count(*) as num_cours from courses 
+group by formateur having count(*) >= 3; 
 
 
 
