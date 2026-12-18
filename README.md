@@ -3,6 +3,7 @@
 ## About
 
 It's a data for an imagined platform of courses online free and paid.
+1
 
 ## Features
 
@@ -12,6 +13,15 @@ It's a data for an imagined platform of courses online free and paid.
 - Seed the database
 - DDL, DQL and DML
 
+### Files role
+1. **schema.sq**l to create the tables structures and columns constraints
+2. **seed.sq**l to fill the tables
+4. **crud.sq**l insert, update and delete actions and test the constrains
+3. **queries.sq**l search, order and group actions + aggregate functions  
+
+### Database table
+- `courses` table
+- `categories` table
 
 ### Requirements
 
