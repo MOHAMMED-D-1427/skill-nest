@@ -30,7 +30,7 @@ It's a data for an imagined platform of courses online free and paid.
 
 ### Tech Stack
 
-![MySQL](https://img.shields.io/badge/mysql-E34F26?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-110ced?style=for-the-badge&logo=mysql&logoColor=white)
 
 
 ## Author
